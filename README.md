@@ -1,3 +1,5 @@
+
+
 # repo-scout-skill
 
 A Claude Code skill that performs comprehensive GitHub repo analysis — architecture, security scanning, strategic value assessment, competitor discovery, and optional Traditional Chinese audio review.
@@ -59,6 +61,9 @@ Then restart Claude Code.
 ```bash
 # Single repo full analysis
 /repo-scout https://github.com/user/repo
+
+# Analyze a local codebase
+/repo-scout ./my-repo
 
 # Compare two repos
 /repo-scout https://github.com/a https://github.com/b
